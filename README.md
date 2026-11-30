@@ -48,7 +48,7 @@
 ## About
 
 <img src="Guitar%20Kakao%20Friends.gif" alt="Guitar Kakao Friends" width="190" align="right" hspace="20"/>
-⚡ TechEurope Big Berlin Hack ( 10k cash)— 🥇 1st Place Track (1st Place) · 🥇 Wildcard Track (1st Place)<br>
+⚡ TechEurope Big Berlin Hack ( 10k cash)— 🥇Overall 1st Place · 🥇 Wildcard Track (1st Place)<br>
 ⚡ TechEurope OpenAI EnergyHack — 🥇 Cloover Track (1st Place) · 🥉 Overall (3rd Place)<br>
 ⚡ Google Developer Group x MLH Agentic Hack —  🥉 4th Place<br>
 ⚡ Impact Hackathon —  🥇 1st Place <br>
